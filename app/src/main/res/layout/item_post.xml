@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- 中间显示时间 -->
+    <TextView
+        android:id="@+id/tv_time_center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="#CECECE"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp"
+        android:text="12:00"
+        android:textColor="#FFFFFF"
+        android:textSize="10sp"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- ================= 左侧布局（别人发的） ================= -->
+    <LinearLayout
+        android:id="@+id/layout_left"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="visible"> <!-- 默认显示，代码里控制 -->
+
+        <!-- 头像 (用圆形首字母代替) -->
+        <TextView
+            android:id="@+id/tv_avatar_left"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:drawable/btn_star_big_on"
+            android:gravity="center"
+            android:text="A"
+            android:textStyle="bold"
+            android:textColor="#000000"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp">
+
+            <TextView
+                android:id="@+id/tv_name_left"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Username"
+                android:textSize="10sp"
+                android:textColor="#888888"
+                android:layout_marginBottom="2dp"/>
+
+            <!-- 消息气泡 -->
+            <TextView
+                android:id="@+id/tv_msg_left"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/chat_bubble_left"
+                android:text="Hello World"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:maxWidth="260dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ================= 右侧布局（我发的） ================= -->
+    <LinearLayout
+        android:id="@+id/layout_right"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:visibility="gone"> <!-- 默认隐藏 -->
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end"
+            android:layout_marginEnd="10dp">
+
+            <!-- 删除按钮（仅自己的消息显示） -->
+            <TextView
+                android:id="@+id/btn_delete_right"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="删除"
+                android:textColor="#FF0000"
+                android:textSize="10sp"
+                android:layout_marginBottom="2dp"/>
+
+            <!-- 消息气泡 (绿色) -->
+            <TextView
+                android:id="@+id/tv_msg_right"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/chat_bubble_right"
+                android:text="My Message"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:maxWidth="260dp"/>
+        </LinearLayout>
+
+        <!-- 右侧头像 -->
+        <TextView
+            android:id="@+id/tv_avatar_right"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:drawable/btn_star_big_on"
+            android:gravity="center"
+            android:text="Me"
+            android:textStyle="bold"
+            android:textColor="#000000"/>
+    </LinearLayout>
+
+</LinearLayout>
